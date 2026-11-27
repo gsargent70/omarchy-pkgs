@@ -1,7 +1,7 @@
 # Maintainer: Ferdous Bhai <https://github.com/ferdousbhai>
 
 pkgname=ghost
-pkgver=0.13.0
+pkgver=0.14.0
 pkgrel=1
 pkgdesc="Your own data and your ghost, answered by a model on your machine"
 # The daemon, the ghost command and the window are native code.
@@ -36,7 +36,7 @@ options=('!debug' '!lto' '!strip')
 # Omarchy's sync-upstream follows the GitHub release named in
 # .omarchy/package.json and rewrites pkgver and the checksum.
 source=("ghost-${pkgver}.tar.gz::https://github.com/ferdousbhai/ghost/releases/download/v${pkgver}/ghost-${pkgver}.tar.gz")
-sha256sums=('b59b4919712beef402c1ad24a535164bb62c8f7f2e92b7e6543bc24d23f171ec')
+sha256sums=('d7a5bfe7e63c40b2bfec8c8b19a2dd75c35ba2462ec3d01000683a2957bdc927')
 
 prepare() {
   cd -- "$srcdir/ghost-${pkgver}"
